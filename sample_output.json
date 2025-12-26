@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Great tool for team collaboration",
+    "description": "Slack has significantly improved communication within our team. The integrations and ease of use are excellent.",
+    "date": "2023-03-15",
+    "reviewer": "John D.",
+    "rating": 4.5,
+    "source": "g2"
+  },
+  {
+    "title": "Good value for money",
+    "description": "The platform offers solid features at a reasonable price. Customer support could be improved.",
+    "date": "2023-06-02",
+    "reviewer": "Anonymous",
+    "rating": 4.0,
+    "source": "capterra"
+  },
+  {
+    "title": "Powerful but has a learning curve",
+    "description": "TrustRadius reviews helped us choose this tool. It is powerful, but onboarding takes time.",
+    "date": "2023-09-10",
+    "reviewer": "Sarah K.",
+    "rating": 8.2,
+    "source": "trustradius"
+  }
+]
